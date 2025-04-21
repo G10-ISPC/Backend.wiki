@@ -10,30 +10,14 @@
 * [Daily](daily)
 
 ## ARTEFACTOS SCRUM
-* [Product Backlog](product-backlog)
-* [Sprint Backlog](sprint-backlog)
-* [Incremento de Producto](incremento-de-producto)
 
 ## ROLES
-* [Product Owner](product-owner)
-* [Scrum Master](scrum-master)
-* [Equipo de Desarrollo](equipo-de-desarrollo)
 
 ## DOCUMENTACIÓN TÉCNICA
-* [Guías de Instalación](guías-de-instalación)
-* [Arquitectura del Sistema](arquitectura-del-sistema)
-* [Guías de Contribución](guías-de-contribución)
-* [Mockup Figma](https://www.figma.com/design/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=0-1&node-type=canvas)
-* [IEEE830 RICCO BURGER APP](https://docs.google.com/document/d/19XQrSp-y-b2a1Qh6RwGAVj8oLc8A2nLK/edit)
+* [IEEE830 RICCO BURGER](https://docs.google.com/document/d/1gJKcecoqxy-4_qM8PV15QEpSLvYyEOkPh3ABRyCh8nQ/edit?pli=1&tab=t.0)
 
 ## TESTING
-* [Automatización de accesibilidad](Automatización-de-accesibilidad)
-* [Testing](testing)
-* [Registro de Errores](Registro-de-Errores)
 
-## SOBRE BASE DE DATOS
-* [Data Base](data-base)
-* [DER](diagrama-entidad-relación)
-* [Modelo Relacional](modelo-relacional)
-* [Script DB](script-data-base)
+## BASE DE DATOS
+
 
