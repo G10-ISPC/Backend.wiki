@@ -20,13 +20,13 @@
 - [Repositorio Fronted Mobile](https://github.com/G10-ISPC/Frontend-Mobile)
 - [Repositorio Backend de Fronted Web y Fronted Mobile](https://github.com/G10-ISPC/Backend)
 
-[Planilla de Usuarios](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=1106946002#gid=1106946002)
-
 ## Decisiones importantes:
 - Se establecen nuevas funciones para la app y la web
 - Se definen correcciones de funcionamiento
 
 [Documento IEEE830](https://docs.google.com/document/d/1gJKcecoqxy-4_qM8PV15QEpSLvYyEOkPh3ABRyCh8nQ/edit?pli=1&tab=t.0)
+
+[Planilla de Usuarios](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=1106946002#gid=1106946002)
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
