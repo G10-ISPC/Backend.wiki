@@ -11,6 +11,8 @@
 * [Daily](daily)
 
 ## ARTEFACTOS SCRUM
+* [Product Backlog](product-backlog)
+* [Sprint Backlog](sprint-backlog)
 
 ## ROLES
 * [Scrum Master](scrum-master)
