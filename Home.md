@@ -4,7 +4,7 @@
 
 Este repositorio contiene el código fuente del backend que alimenta la aplicación mobile de **Ricco Burgers App** y de la pagina web **Ricco Burgers Web** diseñados para la visualización y compra de hamburgesas.
 
-## Ricco Burgers App
+## Ricco Burgers Móvile
 
 - **📝 Lenguaje:** Java
 - **💻 Entorno de desarrollo:** Android Studio
