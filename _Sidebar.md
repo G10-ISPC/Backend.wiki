@@ -12,10 +12,10 @@
 ## ARTEFACTOS SCRUM
 
 ## ROLES
-* SCRUM MASTER :
+* SCRUM MASTER :*
 - [Cevasco, Ernesto Agustin](https://github.com/Noobuyer)
 
-* EQUIPO DE DESARROLLO : 
+* EQUIPO DE DESARROLLO :* 
 - [Arévalo, Carla Elizabeth](https://github.com/CarlaArevalo)
 - [Aricoma, Delfina](https://github.com/DelfinaDAM)
 - [Cos, Mariana](https://github.com/cosmarian)
