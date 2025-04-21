@@ -15,7 +15,7 @@ Este repositorio contiene el código fuente del backend que alimenta la aplicaci
 
 ## Ricco Burgers Backend
 
-- **📝 Lenguaje:** Django (Python)
+- **📝 Lenguaje:** Django + Django REST Framework 
 
 
 Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza una experiencia de usuario fluida y agradable en dispositivos móviles y web.
