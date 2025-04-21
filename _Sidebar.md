@@ -8,6 +8,7 @@
 
 ## CEREMONIAS SCRUM
 * [Sprint Planning](sprint-planning)
+* [Sprint Review](sprint-review)
 * [Daily](daily)
 
 ## ARTEFACTOS SCRUM
