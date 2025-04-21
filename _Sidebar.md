@@ -7,6 +7,7 @@
 ## NUESTRA WEB
 
 ## CEREMONIAS SCRUM
+* [Sprint Planning](sprint-planning)
 * [Daily](daily)
 
 ## ARTEFACTOS SCRUM
