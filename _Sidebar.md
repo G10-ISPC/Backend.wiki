@@ -23,3 +23,7 @@
 * [IEEE830 RICCO BURGER](https://docs.google.com/document/d/1gJKcecoqxy-4_qM8PV15QEpSLvYyEOkPh3ABRyCh8nQ/edit?pli=1&tab=t.0)
 * [Mapa de Sitio](Mapa-sitio)
 
+## DOC. BACKEND
+* [DER](der)
+* [Modelo Relacional](modelo-relacional)
+* [Script actualizado de la base] (script-base-de-datos)
