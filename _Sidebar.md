@@ -26,4 +26,4 @@
 ## DOC. BACKEND
 * [DER](der)
 * [Modelo Relacional](modelo-relacional)
-* [Script actualizado de la base] (script-base-de-datos)
+* [Script Actualizado Base de Datos](script-base)
