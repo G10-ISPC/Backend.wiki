@@ -39,4 +39,12 @@ Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza u
 | Ponce Dalma Florencia del Valle | Análisis, Diseño y Programación |
 
 <br>
+<br>
 
+## 🧑‍💻 Espacios curriculares y Profesores:
+
+## Práctica Profesionalizante: Viviana Guillen,
+
+## Emprendedurismo: 
+
+## Tecnología y Desarrollo: 
