@@ -102,3 +102,24 @@ Se revisan los últimos detalles del Sprint 1: se completa la documentación, se
 
 Se hace el merge a la rama main y se actualiza el README.
 Se deja todo listo para la entrega formal del Sprint 1.
+
+---------------------------------------------------------------------------------------------------------------------------------
+
+Daily 12-05
+
+**Participantes:**
+
+Aricoma
+Arévalo
+Cevasco
+Cos
+Cruz
+Gulle
+Juarez Manescotto
+Ponce
+
+**Puntos tratados**
+
+Se realizó la revisión del estado de cada una de las tareas del Sprint 1, asignadas a cada integrante. 
+
+
