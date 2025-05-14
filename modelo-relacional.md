@@ -1,1 +1,2 @@
-![Modelo Relacional RiccoBurgers drawio](https://github.com/user-attachments/assets/27a339e1-1e46-4148-af82-3b3c10ada675)
+
+![Diagrama de Clases Ricco drawio](https://github.com/user-attachments/assets/5cf3b652-92f2-4fbf-8784-e148283a5af3)
