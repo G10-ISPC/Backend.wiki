@@ -43,8 +43,8 @@ Con una interfaz de usuario interactiva y optimizada, la aplicación garantiza u
 
 ## 🧑‍💻 Espacios curriculares y Profesores:
 
-## Práctica Profesionalizante: Viviana Guillen,
+## Práctica Profesionalizante: Viviana Guillen.
 
-## Emprendedurismo: 
+## Emprendedurismo: Yamil Eloy Salomón.
 
-## Tecnología y Desarrollo: 
+## Tecnología y Desarrollo: Daniel Meloni.
