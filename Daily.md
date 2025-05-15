@@ -1,4 +1,4 @@
-## Daily 19-04
+## Daily 19-04 (Sprin 0)
 
 **Participantes:**
 
@@ -17,7 +17,7 @@ Se hace una revision del trabajo realizado para evaluar su funcionalidad. Se des
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-## Daily 21-04
+## Daily 21-04 (Sprin 0)
 
 **Participantes:**
 
@@ -36,7 +36,7 @@ Se define la documentación para el proyecto y se carga a Git Hub
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-Daily 02-05
+Daily 02-05 (Sprin 1)
 
 **Participantes**:
 
@@ -59,7 +59,7 @@ Se definen los primeros issues en el tablero Kanban y se establecen los entregab
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-Daily 04-05
+Daily 04-05 (Sprin 1)
 
 **Participantes:**
 
@@ -83,7 +83,7 @@ Se actualizan tareas en el Kanban.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-Daily 05-05
+Daily 05-05 (Sprin 1)
 
 **Participantes:**
 
@@ -105,7 +105,7 @@ Se deja todo listo para la entrega formal del Sprint 1.
 
 ---------------------------------------------------------------------------------------------------------------------------------
 
-Daily 12-05
+Daily 12-05 (Sprin 1)
 
 **Participantes:**
 
