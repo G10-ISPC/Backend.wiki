@@ -58,7 +58,7 @@
 
 #🧭 Acta Sprint 2
 
-**📅 Fecha: ** 20 de mayo de 2025
+**📅 Fecha:** 20 de mayo de 2025
 
 **👥 Participantes:**
 - Aricoma
@@ -70,7 +70,7 @@
 - Juarez Manescotto
 - Ponce
 
-** 🎯 Objetivo del Sprint**
+**🎯 Objetivo del Sprint**
 Desarrollar e integrar funcionalidades clave en la aplicación móvil y el backend, enfocadas en el flujo completo de compra y la gestión de pedidos. Las metas incluyen:
 
 Permitir agregar productos al carrito desde la app móvil.
@@ -98,7 +98,7 @@ Se acordó trabajar con reuniones breves de seguimiento para mantener la visibil
 
 Se continuará fortaleciendo la colaboración a través de revisiones cruzadas y apoyo entre pares en tareas complejas.
 
-** 🛠 Áreas de trabajo en este sprint**
+**🛠 Áreas de trabajo en este sprint**
 Flujo de pago: integración con Mercado Pago, validación de resultados, protección de claves.
 
 Carrito de compras: selección de productos, validación de stock, conexión con base de datos.
@@ -111,5 +111,5 @@ Seguridad y acceso: autenticación, control de rutas protegidas y pruebas básic
 
 Accesibilidad: evaluación inicial según estándares.
 
-** 📌 Recursos y referencias**
+**📌 Recursos y referencias**
 [Plantilla de Historias de Usuarios](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=444501986#gid=444501986)
