@@ -32,8 +32,6 @@
 
 - Faltó revisión cruzada de avances, y en algunos casos no se ofreció ayuda al detectar que una tarea no estaba completa.
 
-- Hubo confusión respecto a tareas pendientes del sprint anterior que quedaron sin cerrar.
-
 - Algunos miembros expresaron que podrían haber hecho más, pero se sintieron inseguros o poco motivados.
 
 
