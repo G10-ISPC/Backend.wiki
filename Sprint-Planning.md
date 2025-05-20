@@ -91,31 +91,31 @@ Sentar las bases para la documentación técnica del proyecto.
 
 
 ##✅ Decisiones importantes
-Se definieron las historias de usuario y tareas que componen el alcance del sprint, priorizadas en base a valor de negocio y dependencias técnicas.
+- Se definieron las historias de usuario y tareas que componen el alcance del sprint, priorizadas en base a valor de negocio y dependencias técnicas.
 
-Las tareas fueron estimadas por el equipo y se distribuyeron de acuerdo con la disponibilidad y experiencia de cada integrante.
+- Las tareas fueron estimadas por el equipo y se distribuyeron de acuerdo con la disponibilidad y experiencia de cada integrante.
 
-Se identificaron funcionalidades críticas que deben quedar conectadas de extremo a extremo (frontend–backend).
+- Se identificaron funcionalidades críticas que deben quedar conectadas de extremo a extremo (frontend–backend).
 
-Se acordó trabajar con reuniones breves de seguimiento para mantener la visibilidad del avance.
+- Se acordó trabajar con reuniones breves de seguimiento para mantener la visibilidad del avance.
 
-Se continuará fortaleciendo la colaboración a través de revisiones cruzadas y apoyo entre pares en tareas complejas.
+- Se continuará fortaleciendo la colaboración a través de revisiones cruzadas y apoyo entre pares en tareas complejas.
 
 
 ##🛠 Áreas de trabajo en este sprint
-Flujo de pago: integración con Mercado Pago, validación de resultados, protección de claves.
+- Flujo de pago: integración con Mercado Pago, validación de resultados, protección de claves.
 
-Carrito de compras: selección de productos, validación de stock, conexión con base de datos.
+- Carrito de compras: selección de productos, validación de stock, conexión con base de datos.
 
-Historial de pedidos: vista para clientes y para administradores con detalle de cada compra.
+- Historial de pedidos: vista para clientes y para administradores con detalle de cada compra.
 
-Cancelación de pedidos: lógica para anular compras dentro del período permitido.
+- Cancelación de pedidos: lógica para anular compras dentro del período permitido.
 
-Seguridad y acceso: autenticación, control de rutas protegidas y pruebas básicas de seguridad.
+- Seguridad y acceso: autenticación, control de rutas protegidas y pruebas básicas de seguridad.
 
-Accesibilidad: evaluación inicial según estándares.
+- Accesibilidad: evaluación inicial según estándares.
 
 
 ##📌 Recursos y referencias
 
-[Plantilla de Historias de Usuarios](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=444501986#gid=444501986)
+- [Plantilla de Historias de Usuarios](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=444501986#gid=444501986)
