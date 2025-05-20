@@ -10,6 +10,7 @@
 * [Sprint Planning](sprint-planning)
 * [Sprint Review](sprint-review)
 * [Daily](daily)
+* [Sprint Retrospective](retrospective)
 
 ## ARTEFACTOS SCRUM
 * [Product Backlog](product-backlog)
