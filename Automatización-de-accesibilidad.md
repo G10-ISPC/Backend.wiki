@@ -1,0 +1,2 @@
+Automatización de Accesibilidad:
+Informe de Accesibilidad: [Informe de Revisión y Mejora de Accesibilidad 2025](https://docs.google.com/document/d/105pbggwQrBTLbVnKIRzd6iyHyN2uIlF6CFm3IkDVZBU/edit?tab=t.0#heading=h.dfmpm7md2oio)
