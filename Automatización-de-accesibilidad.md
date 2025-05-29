@@ -3,8 +3,6 @@
 
 <img src="https://github.com/user-attachments/assets/9b7231b0-df67-4f6e-b658-355d9d041723" alt="Accesibilidad logo" width="60"/>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Accessibility.svg" alt="Accessibility Symbol" width="60"/>
-
 
 
 
