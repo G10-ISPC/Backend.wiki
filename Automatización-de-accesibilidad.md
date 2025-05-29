@@ -13,10 +13,13 @@
 
 >Este documento contiene los resultados de las auditorías automáticas y las verificaciones manuales sugeridas por Lighthouse, aplicadas a las pantallas principales de la app web.
 
+
+
 * Corrección del Informe de accesibilidad Web:
 [Corrección de errores de accesibilidad - WEB 2025](https://docs.google.com/document/d/10REw0jeFavxb7s_ZkMjOn2wredB-qDwwA2CvMk_LaXw/edit?tab=t.0#heading=h.llwaqqfn1rx)
 
 >Este documento detalla las correcciones implementadas en la interfaz web, basadas en los errores identificados durante la auditoría.
+
 
 
 
