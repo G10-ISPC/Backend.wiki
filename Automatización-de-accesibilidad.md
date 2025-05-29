@@ -3,6 +3,12 @@
 
 <img src="https://github.com/user-attachments/assets/9b7231b0-df67-4f6e-b658-355d9d041723" alt="Accesibilidad logo" width="60"/>
 
+<p align="left">
+  <img src="https://www.w3.org/WAI/assets/images/logo-wai.png" alt="WAI Logo" width="100"/>
+  <strong>Estándares WCAG:</strong> Se aplican las directrices del W3C para asegurar el cumplimiento de los niveles A, AA o AAA según el caso.
+</p>
+
+
 
 * Informe de Accesibilidad - Aplicación WEB:
 [Informe de Revisión y Mejora de Accesibilidad WEB 2025](https://docs.google.com/document/d/1I-JJEjuEmnxXaBHdIAiMnxdCSplgjylAja_cU0sf6Kc/edit?tab=t.0#heading=h.eoxibgq4n7bi)
