@@ -5,12 +5,13 @@
 
 ***
 
-
 Este documento contiene los resultados de las auditorías automáticas y las verificaciones manuales sugeridas por Lighthouse, aplicadas a las pantallas principales de la app web.
 
 
 * Informe de Accesibilidad - Aplicación Móvil:
 [Informe de Revisión y Mejora de Accesibilidad Móvil 2025](https://docs.google.com/document/d/105pbggwQrBTLbVnKIRzd6iyHyN2uIlF6CFm3IkDVZBU/edit?tab=t.0#heading=h.dfmpm7md2oio)
+
+***
 
 Las observaciones del informe realizado en 2024 fueron utilizadas como punto de partida para aplicar mejoras específicas en esta versión. En su momento, muchas de esas recomendaciones no llegaron a implementarse, por lo que en este ciclo (2025) se priorizó su resolución, enfocándonos en mejorar la accesibilidad sin comprometer la estética ni la coherencia visual de la interfaz.
 
