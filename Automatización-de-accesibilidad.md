@@ -1,5 +1,5 @@
 ### Automatización de Accesibilidad:
-![Lighthouse Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Lighthouse_Logo.svg/2048px-Lighthouse_Logo.svg.png)
+![Lighthouse Logo](https://raw.githubusercontent.com/GoogleChrome/lighthouse/master/assets/lighthouse-logo.png)
 
 
 * Informe de Accesibilidad - Aplicación WEB:
