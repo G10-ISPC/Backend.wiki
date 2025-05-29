@@ -1,4 +1,6 @@
 ### Automatización de Accesibilidad:
+![Lighthouse Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Lighthouse_Logo.svg/2048px-Lighthouse_Logo.svg.png)
+
 
 * Informe de Accesibilidad - Aplicación WEB:
 [Informe de Revisión y Mejora de Accesibilidad WEB 2025](https://docs.google.com/document/d/1I-JJEjuEmnxXaBHdIAiMnxdCSplgjylAja_cU0sf6Kc/edit?tab=t.0#heading=h.eoxibgq4n7bi)
