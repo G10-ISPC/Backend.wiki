@@ -10,15 +10,8 @@
 * Corrección del Informe de accesibilidad Web:
 [Corrección de errores de accesibilidad - WEB 2025](https://docs.google.com/document/d/10REw0jeFavxb7s_ZkMjOn2wredB-qDwwA2CvMk_LaXw/edit?tab=t.0#heading=h.llwaqqfn1rx)
 
->Este documento detalla las correcciones implementadas en la interfaz web, basadas en los errores identificados durante la auditoría. Las acciones incluyen:
+>Este documento detalla las correcciones implementadas en la interfaz web, basadas en los errores identificados durante la auditoría.
 
-Ajustes de contraste para botones y texto.
-
-Reestructuración semántica de encabezados (h1 → h2 → h3, etc.).
-
-Incorporación de atributos aria-label para inputs sin etiquetas visibles.
-
-Verificación de navegación por teclado y accesibilidad con lector de pantalla.
 
 
 * Informe de Accesibilidad - Aplicación Móvil:
