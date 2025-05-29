@@ -5,7 +5,7 @@
 
 
 
-Este documento contiene los resultados de las auditorías automáticas y las verificaciones manuales sugeridas por Lighthouse, aplicadas a las pantallas principales de la app web.
+>Este documento contiene los resultados de las auditorías automáticas y las verificaciones manuales sugeridas por Lighthouse, aplicadas a las pantallas >principales de la app web.
 
 
 * Informe de Accesibilidad - Aplicación Móvil:
@@ -13,6 +13,6 @@ Este documento contiene los resultados de las auditorías automáticas y las ver
 
 
 
-Las observaciones del informe realizado en 2024 fueron utilizadas como punto de partida para aplicar mejoras específicas en esta versión. En su momento, muchas de esas recomendaciones no llegaron a implementarse, por lo que en este ciclo (2025) se priorizó su resolución, enfocándonos en mejorar la accesibilidad sin comprometer la estética ni la coherencia visual de la interfaz.
-
-Actualmente, todas las observaciones del informe 2024 han sido corregidas. Falta incorporar una nueva auditoría que se realizará una vez que el resto del equipo de desarrollo suba los componentes actualizados de Android. Esa evaluación se agregará como una prueba complementaria final.
+>Las observaciones del informe realizado en 2024 fueron utilizadas como punto de partida para aplicar mejoras específicas en esta versión. En su momento, >muchas de esas recomendaciones no llegaron a implementarse, por lo que en este ciclo (2025) se priorizó su resolución, enfocándonos en mejorar la >accesibilidad sin comprometer la estética ni la coherencia visual de la interfaz.
+>
+>Actualmente, todas las observaciones del informe 2024 han sido corregidas. Falta incorporar una nueva auditoría que se realizará una vez que el resto >del equipo de desarrollo suba los componentes actualizados de Android. Esa evaluación se agregará como una prueba complementaria final.
