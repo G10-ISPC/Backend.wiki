@@ -1,5 +1,5 @@
 ### Automatización de Accesibilidad:
-<img src="https://github.com/user-attachments/assets/b6091b42-c466-4829-b722-b9e095581acb" alt="Lighthouse Logo" width="120"/>
+<img src="https://github.com/user-attachments/assets/b6091b42-c466-4829-b722-b9e095581acb" alt="Lighthouse Logo" width="60"/>
 
 * Informe de Accesibilidad - Aplicación WEB:
 [Informe de Revisión y Mejora de Accesibilidad WEB 2025](https://docs.google.com/document/d/1I-JJEjuEmnxXaBHdIAiMnxdCSplgjylAja_cU0sf6Kc/edit?tab=t.0#heading=h.eoxibgq4n7bi)
