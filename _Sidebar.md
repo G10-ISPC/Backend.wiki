@@ -2,7 +2,8 @@
 
 ## NUESTRA APLICACIÓN
 * [Video Presentación de Ricco Mobile con Funcionalidad](https://youtu.be/PupEwWpnG0c)
-* [Video RiccoApp Estatico](https://www.youtube.com/watch?v=DL9KUXR6U98)
+* [Figma Prototype Mobile](https://www.figma.com/proto/uCmEEUZkR1uyydcwfabKlv/Ricco?node-id=4-85&t=9xXCk6l5frd3uDya-1 )
+* [Elevator Pitch](https://www.youtube.com/watch?v=VZLRAGCWi1s)
 
 ## NUESTRA WEB
 
