@@ -1,7 +1,7 @@
 # INICIO
 
 ## NUESTRA APLICACIÓN
-* [Video Presentación de RiccoApp con Funcionalidad](https://youtu.be/PupEwWpnG0c)
+* [Video Presentación de Ricco Mobile con Funcionalidad](https://youtu.be/PupEwWpnG0c)
 * [Video RiccoApp Estatico](https://www.youtube.com/watch?v=DL9KUXR6U98)
 
 ## NUESTRA WEB
