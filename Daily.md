@@ -122,4 +122,64 @@ Ponce
 
 Se realizó la revisión del estado de cada una de las tareas del Sprint 1, asignadas a cada integrante. 
 
+----------------------------------------------------------------------------------------------------------------------------------
 
+Daily 15-05 (Sprint 2)
+
+**Participantes:**
+
+Aricoma Arévalo Cevasco Cos Cruz Gulle Juarez Manescotto Ponce
+
+Puntos tratados:
+
+Avance al 40%
+Bloqueo por documentación incompleta
+Pruebas de rendimiento en curso
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+Daily 18-05 (Sprint 2)
+
+Participantes:
+Aricoma Arévalo Cevasco Cos Cruz Gulle Juarez Manescotto Ponce
+
+Puntos tratados:
+
+Demo interna exitosa
+Solucionado bloqueo con OAuth
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+Daily 22-05 (Sprint 2)
+
+Participantes:
+Aricoma Arévalo Cevasco Cos Cruz Gulle Juarez Manescotto Ponce
+
+Puntos tratados:
+
+Listas para QA
+Optimización completada en un 80%
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+Daily 26-05 (Sprint 2)
+
+Participantes:
+Aricoma Arévalo Cevasco Cos Cruz Gulle Juarez Manescotto Ponce
+
+Puntos tratados:
+
+Ensayar flujo de reportes  y autenticación 
+Actualizar el backlog
+
+----------------------------------------------------------------------------------------------------------------------------------
+
+Daily 29-05 (Sprint 2)
+
+Participantes:
+Aricoma Arévalo Cevasco Cos Cruz Gulle Juarez Manescotto Ponce
+
+Puntos tratados:
+
+Reconfiguracion de Backlog
+Observaciones menores
