@@ -10,4 +10,4 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Se presenta link al documento
-## [Sprint 2 Backlog](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=444501986#gid=444501986)
+## [Sprint 2 Backlog](https://docs.google.com/spreadsheets/d/1iw_aqnmDM84Ad03UVNJV5YXD6O9daUQG-Ci73R5qrn0/edit?gid=77995781#gid=77995781)
