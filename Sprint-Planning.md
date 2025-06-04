@@ -62,7 +62,6 @@
 
 **👥 Participantes:**
 
-- Aricoma
 - Arévalo
 - Cevasco
 - Cos
